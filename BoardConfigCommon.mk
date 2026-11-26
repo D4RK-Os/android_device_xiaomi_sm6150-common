@@ -112,7 +112,7 @@ TARGET_USES_ION := true
 -include vendor/lineage/config/BoardConfigReservedSize.mk
 -include vendor/halcyon/config/BoardConfigReservedSize.mk
 
-ifeq (,$(filter true, $(WITHOUT_RESERVED_SIZE) $(WITH_GMS) $(ARROW_GAPPS)))
+ifeq (,$(filter true, $(WITHOUT_RESERVED_SIZE)))
     BOARD_PRODUCTIMAGE_EXTFS_INODE_COUNT := -1
     BOARD_SYSTEMIMAGE_EXTFS_INODE_COUNT := -1
     BOARD_SYSTEM_EXTIMAGE_EXTFS_INODE_COUNT := -1
